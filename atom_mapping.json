@@ -1,0 +1,283 @@
+{
+  "settings": {
+    "working_directory": "C:\\Users\\nanae\\RMSDBatch",
+    "theozyme_pdb": "theozyme.pdb",
+    "chai_file_pattern": "*.pdb",
+    "output_csv": "rmsd_results.csv",
+    "exclude_files": [
+      "theozyme.pdb"
+    ]
+  },
+  "residue_mappings": [
+    {
+      "label": "CatalyticSER",
+      "theozyme": {
+        "chain": "A",
+        "residue_number": 120,
+        "insertion_code": "",
+        "residue_name": "SER"
+      },
+      "chai": {
+        "chain": "A",
+        "residue_number": 136,
+        "insertion_code": "",
+        "residue_name": "SER"
+      },
+      "atoms": [
+        {
+          "theozyme_atom": "OG",
+          "chai_atom": "OG",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": true
+        },
+        {
+          "theozyme_atom": "CB",
+          "chai_atom": "CB",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "CA",
+          "chai_atom": "CA",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        }
+      ]
+    },
+    {
+      "label": "HIS",
+      "theozyme": {
+        "chain": "A",
+        "residue_number": 188,
+        "insertion_code": "",
+        "residue_name": "HIS"
+      },
+      "chai": {
+        "chain": "A",
+        "residue_number": 161,
+        "insertion_code": "",
+        "residue_name": "HIS"
+      },
+      "atoms": [
+        {
+          "theozyme_atom": "NE2",
+          "chai_atom": "NE2",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": true
+        },
+        {
+          "theozyme_atom": "CE1",
+          "chai_atom": "CE1",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "ND1",
+          "chai_atom": "ND1",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": true
+        },
+        {
+          "theozyme_atom": "CG",
+          "chai_atom": "CG",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "CD2",
+          "chai_atom": "CD2",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        }
+      ]
+    },
+    {
+      "label": "ASP",
+      "theozyme": {
+        "chain": "A",
+        "residue_number": 175,
+        "insertion_code": "",
+        "residue_name": "ASP"
+      },
+      "chai": {
+        "chain": "A",
+        "residue_number": 164,
+        "insertion_code": "",
+        "residue_name": "ASP"
+      },
+      "atoms": [
+        {
+          "theozyme_atom": "OD2",
+          "chai_atom": "OD2",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": true
+        },
+        {
+          "theozyme_atom": "CG",
+          "chai_atom": "CG",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "CB",
+          "chai_atom": "CB",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        }
+      ]
+    },
+    {
+      "label": "OtherSER",
+      "theozyme": {
+        "chain": "A",
+        "residue_number": 42,
+        "insertion_code": "",
+        "residue_name": "SER"
+      },
+      "chai": {
+        "chain": "A",
+        "residue_number": 140,
+        "insertion_code": "",
+        "residue_name": "SER"
+      },
+      "atoms": [
+        {
+          "theozyme_atom": "OG",
+          "chai_atom": "OG",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": true
+        },
+        {
+          "theozyme_atom": "CB",
+          "chai_atom": "CB",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "CA",
+          "chai_atom": "CA",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "N",
+          "chai_atom": "N",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        }
+      ]
+    },
+    {
+      "label": "GLN",
+      "theozyme": {
+        "chain": "A",
+        "residue_number": 121,
+        "insertion_code": "",
+        "residue_name": "GLN"
+      },
+      "chai": {
+        "chain": "A",
+        "residue_number": 137,
+        "insertion_code": "",
+        "residue_name": "GLN"
+      },
+      "atoms": [
+        {
+          "theozyme_atom": "N",
+          "chai_atom": "N",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": true
+        },
+        {
+          "theozyme_atom": "CA",
+          "chai_atom": "CA",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "CB",
+          "chai_atom": "CB",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "CG",
+          "chai_atom": "CG",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "CD",
+          "chai_atom": "CD",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "NE2",
+          "chai_atom": "NE2",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": true
+        }
+      ]
+    },
+    {
+      "label": "ASN",
+      "theozyme": {
+        "chain": "A",
+        "residue_number": 84,
+        "insertion_code": "",
+        "residue_name": "ASN"
+      },
+      "chai": {
+        "chain": "A",
+        "residue_number": 88,
+        "insertion_code": "",
+        "residue_name": "ASN"
+      },
+      "atoms": [
+        {
+          "theozyme_atom": "CB",
+          "chai_atom": "CB",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "CG",
+          "chai_atom": "CG",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": false
+        },
+        {
+          "theozyme_atom": "ND2",
+          "chai_atom": "ND2",
+          "use_for_alignment": true,
+          "include_in_RMSD": true,
+          "report_individual_deviation": true
+        }
+      ]
+    }
+  ]
+}
